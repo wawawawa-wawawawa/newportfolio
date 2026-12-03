@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#edf4f8">
+  <meta name="description" content="クリエイティブポートフォリオ">
+
+  <title>WORKS | PORTFOLIO</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-works">
+  <a class="skip-link" href="#main-content">本文へスキップ</a>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="トップページへ">
+      PORTFOLIO
+    </a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="menu-button" aria-label="メニューを開閉">
+      <i></i>
+      <i></i>
+    </label>
+
+    <nav class="site-nav" aria-label="メインメニュー">
+      <a href="index.html">HOME</a>
+      <a href="profile.html">PROFILE</a>
+      <a href="works.html" aria-current="page">WORKS</a>
+      <a href="favorite.html">FAVORITE</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="subpage section-shell">
+    <section class="page-heading reveal">
+      <p class="eyebrow">SELECTED CREATIONS</p>
+      <h1>WORKS</h1>
+      <p>これまでに制作した作品</p>
+    </section>
+
+    <section class="work-section reveal">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">01 / GRAPHIC</p>
+          <h2>グラフィック</h2>
+        </div>
+        <span>ILLUSTRATOR</span>
+      </div>
+
+      <div class="work-grid three">
+        <article
+          class="work-item"
+          data-title="作品タイトル"
+          data-description="制作テーマや意図を記載します。"
+          data-tools="Illustrator / Photoshop"
+          data-year="2026"
+        >
+          <button class="work-detail-button" type="button" aria-label="作品タイトルの詳細を見る">
+            <div class="work-image">
+              <img src="images/01.jpg" alt="作品タイトル" loading="lazy">
+            </div>
+            <div class="work-caption">
+              <b>01</b>
+              <h3>作品タイトル</h3>
+            </div>
+          </button>
+        </article>
+
+        <figure class="work-item">
+          <div class="work-image">
+            <img src="images/02.jpg" alt="グラフィック作品 2">
+          </div>
+          <figcaption>
+            <b>02</b>
+            <span>グラフィック制作</span>
+          </figcaption>
+        </figure>
+
+        <figure class="work-item">
+          <div class="work-image">
+            <img src="images/03.pdf" alt="グラフィック作品 3">
+          </div>
+          <figcaption>
+            <b>03</b>
+            <span>ビジュアル表現</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="work-section reveal">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">03 / MOVIE</p>
+          <h2>映像作品</h2>
+        </div>
+        <span>VIDEO</span>
+      </div>
+
+      <div class="video-grid">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/X-cojGQLPQw"
+            title="映像作品 1"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/dMUpE2tVngg"
+            title="映像作品 2"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="work-section reveal">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">04 / WEB</p>
+          <h2>ウェブサイト</h2>
+        </div>
+        <span>WEB DESIGN</span>
+      </div>
+
+      <div class="work-grid three">
+        <article class="work-item published-work">
+          <div class="work-preview pc-preview">
+            <iframe src="https://wawawawa-wawawawa.github.io/ori/" title="ORIウェブサイトのPC版プレビュー" loading="lazy"></iframe>
+          </div>
+          <figcaption>
+            <b>01</b>
+            <a href="https://wawawawa-wawawawa.github.io/ori/" target="_blank" rel="noopener noreferrer">ORIウェブサイトを見る</a>
+          </figcaption>
+        </article>
+
+        <article class="work-item published-work">
+          <div class="work-preview pc-preview">
+            <iframe src="https://wawawawa-wawawawa.github.io/idol/" title="IDOLウェブサイトのPC版プレビュー" loading="lazy"></iframe>
+          </div>
+          <figcaption>
+            <b>02</b>
+            <a href="https://wawawawa-wawawawa.github.io/idol/" target="_blank" rel="noopener noreferrer">IDOLウェブサイトを見る</a>
+          </figcaption>
+        </article>
+
+        <article class="work-item work-placeholder">
+          <div class="work-image"><span>WEB / 03</span></div>
+          <figcaption><b>03</b><span>制作予定作品</span></figcaption>
+        </article>
+      </div>
+    </section>
+
+    <dialog class="work-dialog" id="work-dialog">
+      <button class="dialog-close" type="button" aria-label="詳細を閉じる">&times;</button>
+
+      <div class="dialog-content">
+        <p class="eyebrow">WORK DETAIL</p>
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-description"></p>
+
+        <dl class="work-meta">
+          <dt>制作年</dt>
+          <dd id="dialog-year"></dd>
+          <dt>使用ツール</dt>
+          <dd id="dialog-tools"></dd>
+        </dl>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <p>PORTFOLIO</p>
+    <small>&copy; 2026 My Portfolio</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

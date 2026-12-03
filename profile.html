@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#edf4f8">
+  <meta name="description" content="クリエイティブポートフォリオ">
+
+  <title>PROFILE | PORTFOLIO</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  >
+</head>
+
+<body class="page-profile">
+  <a class="skip-link" href="#main-content">本文へスキップ</a>
+  <!-- グローバルヘッダー -->
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="トップページへ">
+      PORTFOLIO
+    </a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+    <label for="nav-toggle" class="menu-button" aria-label="メニューを開閉">
+      <i></i>
+      <i></i>
+    </label>
+
+    <nav class="site-nav" aria-label="メインメニュー">
+      <a href="index.html">HOME</a>
+      <a href="profile.html" aria-current="page">PROFILE</a>
+      <a href="works.html">WORKS</a>
+      <a href="favorite.html">FAVORITE</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="subpage section-shell">
+    <!-- ページ固有のコンテンツ -->
+    <section class="page-heading reveal">
+      <p class="eyebrow">ABOUT ME</p>
+      <h1>PROFILE</h1>
+      <p>わたしについて</p>
+    </section>
+
+    <section class="profile-layout reveal">
+      <div class="profile-photo-wrap">
+        <img class="profile-photo" src="images/profile.png" alt="中尾桃瀬のプロフィール写真">
+        <small class="photo-caption">Momose Nakao</small>
+      </div>
+
+      <div class="profile-info">
+        <p class="eyebrow">ABOUT / 01</p>
+        <h2>中尾 桃瀬</h2>
+        <p class="profile-school">九州産業大学 芸術学部<br>ソーシャルデザイン学科 三年</p>
+        <div class="thin-line"></大学でデザイン全般を学んでいます。特にウェブサイト制作に興味があります。v>
+        <p class="profile-text">ｓ</p>
+        <div class="keyword-list" aria-label="キーワード">
+          <span>Design</span>
+          <span>Visual</span>
+          <span>Web</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="profile-message reveal">
+      <p class="eyebrow">MY MESSAGE</p>
+      <h2>伝わるデザインを、やさしく表現する。</h2>
+      <p>見る人の心に残るものづくりを目指しています。<br>これまでの制作や、好きなものをこのポートフォリオにまとめています。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>PORTFOLIO</p>
+    <small>&copy; 2026 My Portfolio</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
